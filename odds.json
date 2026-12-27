@@ -4369,7 +4369,7 @@
   "Race_7": [
     {
       "id": "20261227S1QIN7",
-      "status": "CLOSED",
+      "status": "PAYOUT",
       "sellStatus": "STOP_SELL",
       "oddsType": "QIN",
       "lastUpdateTime": "2026-12-27T14:43:03.367+08:00",
@@ -5231,10 +5231,10 @@
   "Race_8": [
     {
       "id": "20261227S1QIN8",
-      "status": "START_SELL",
-      "sellStatus": "START_SELL",
+      "status": "PAYOUT",
+      "sellStatus": "STOP_SELL",
       "oddsType": "QIN",
-      "lastUpdateTime": "2026-12-27T14:55:13.265+08:00",
+      "lastUpdateTime": "2026-12-27T15:27:14.033+08:00",
       "guarantee": null,
       "minTicketCost": 0,
       "name_en": null,
@@ -5248,38 +5248,38 @@
       "cWinSelections": [],
       "oddsNodes": [
         {
-          "combString": "08,12",
+          "combString": "12,13",
           "oddsValue": "11",
           "hotFavourite": true,
-          "oddsDropValue": 0,
+          "oddsDropValue": 26.66,
           "bankerOdds": []
         },
         {
-          "combString": "08,13",
-          "oddsValue": "12",
+          "combString": "08,12",
+          "oddsValue": "16",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "12,13",
+          "combString": "08,13",
           "oddsValue": "17",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "03,08",
-          "oddsValue": "20",
+          "combString": "03,13",
+          "oddsValue": "19",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 40.62,
           "bankerOdds": []
         },
         {
-          "combString": "05,08",
-          "oddsValue": "21",
+          "combString": "02,13",
+          "oddsValue": "22",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 47.61,
           "bankerOdds": []
         },
         {
@@ -5290,799 +5290,799 @@
           "bankerOdds": []
         },
         {
-          "combString": "05,12",
-          "oddsValue": "31",
+          "combString": "02,12",
+          "oddsValue": "27",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 37.2,
           "bankerOdds": []
         },
         {
-          "combString": "04,08",
-          "oddsValue": "31",
+          "combString": "04,13",
+          "oddsValue": "29",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 48.21,
           "bankerOdds": []
         },
         {
-          "combString": "03,13",
-          "oddsValue": "33",
+          "combString": "11,12",
+          "oddsValue": "34",
+          "hotFavourite": false,
+          "oddsDropValue": 8.1,
+          "bankerOdds": []
+        },
+        {
+          "combString": "03,08",
+          "oddsValue": "34",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
           "combString": "03,12",
-          "oddsValue": "33",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,08",
-          "oddsValue": "36",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "11,12",
-          "oddsValue": "38",
+          "oddsValue": "35",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
           "combString": "05,13",
+          "oddsValue": "40",
+          "hotFavourite": false,
+          "oddsDropValue": 2.43,
+          "bankerOdds": []
+        },
+        {
+          "combString": "02,03",
+          "oddsValue": "40",
+          "hotFavourite": false,
+          "oddsDropValue": 6.97,
+          "bankerOdds": []
+        },
+        {
+          "combString": "02,08",
           "oddsValue": "41",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "08,11",
-          "oddsValue": "42",
+          "combString": "05,08",
+          "oddsValue": "43",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "02,03",
+          "combString": "05,12",
           "oddsValue": "44",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "01,08",
-          "oddsValue": "46",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "03,05",
-          "oddsValue": "47",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,12",
-          "oddsValue": "49",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,13",
-          "oddsValue": "49",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "03,11",
-          "oddsValue": "51",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
           "combString": "02,11",
-          "oddsValue": "54",
+          "oddsValue": "44",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 8.33,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,13",
+          "oddsValue": "49",
+          "hotFavourite": false,
+          "oddsDropValue": 26.86,
           "bankerOdds": []
         },
         {
           "combString": "04,12",
-          "oddsValue": "62",
+          "oddsValue": "51",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 7.27,
           "bankerOdds": []
         },
         {
-          "combString": "04,05",
-          "oddsValue": "65",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,05",
-          "oddsValue": "65",
+          "combString": "13,15",
+          "oddsValue": "56",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
           "combString": "06,13",
-          "oddsValue": "68",
+          "oddsValue": "56",
           "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "04,13",
-          "oddsValue": "69",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "04,11",
-          "oddsValue": "69",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,13",
-          "oddsValue": "71",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "08,14",
-          "oddsValue": "77",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "05,11",
-          "oddsValue": "82",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,02",
-          "oddsValue": "87",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "06,08",
-          "oddsValue": "88",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 9.67,
           "bankerOdds": []
         },
         {
           "combString": "13,14",
-          "oddsValue": "91",
+          "oddsValue": "56",
+          "hotFavourite": false,
+          "oddsDropValue": 34.11,
+          "bankerOdds": []
+        },
+        {
+          "combString": "03,11",
+          "oddsValue": "56",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "01,03",
-          "oddsValue": "93",
+          "combString": "02,05",
+          "oddsValue": "57",
+          "hotFavourite": false,
+          "oddsDropValue": 22.97,
+          "bankerOdds": []
+        },
+        {
+          "combString": "08,11",
+          "oddsValue": "58",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "08,09",
-          "oddsValue": "96",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,12",
-          "oddsValue": "97",
+          "combString": "04,08",
+          "oddsValue": "59",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
           "combString": "02,04",
-          "oddsValue": "99",
+          "oddsValue": "62",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 4.61,
           "bankerOdds": []
         },
         {
           "combString": "03,04",
-          "oddsValue": "99",
+          "oddsValue": "67",
+          "hotFavourite": false,
+          "oddsDropValue": 16.25,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,02",
+          "oddsValue": "73",
+          "hotFavourite": false,
+          "oddsDropValue": 34.23,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,08",
+          "oddsValue": "74",
           "hotFavourite": false,
           "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "04,11",
+          "oddsValue": "74",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "03,05",
+          "oddsValue": "78",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,12",
+          "oddsValue": "79",
+          "hotFavourite": false,
+          "oddsDropValue": 5.95,
+          "bankerOdds": []
+        },
+        {
+          "combString": "05,11",
+          "oddsValue": "80",
+          "hotFavourite": false,
+          "oddsDropValue": 9.09,
           "bankerOdds": []
         },
         {
           "combString": "12,14",
-          "oddsValue": "107",
+          "oddsValue": "82",
           "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "08,10",
-          "oddsValue": "117",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "07,08",
-          "oddsValue": "120",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "08,15",
-          "oddsValue": "121",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,05",
-          "oddsValue": "126",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "06,12",
-          "oddsValue": "138",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "05,14",
-          "oddsValue": "147",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "11,14",
-          "oddsValue": "152",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,06",
-          "oddsValue": "153",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "08,16",
-          "oddsValue": "156",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,14",
-          "oddsValue": "159",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,11",
-          "oddsValue": "173",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "10,12",
-          "oddsValue": "176",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "03,06",
-          "oddsValue": "205",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,07",
-          "oddsValue": "205",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,04",
-          "oddsValue": "206",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "13,15",
-          "oddsValue": "206",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,09",
-          "oddsValue": "222",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 19.6,
           "bankerOdds": []
         },
         {
           "combString": "12,15",
-          "oddsValue": "234",
+          "oddsValue": "88",
+          "hotFavourite": false,
+          "oddsDropValue": 42.48,
+          "bankerOdds": []
+        },
+        {
+          "combString": "06,12",
+          "oddsValue": "89",
+          "hotFavourite": false,
+          "oddsDropValue": 32.06,
+          "bankerOdds": []
+        },
+        {
+          "combString": "04,05",
+          "oddsValue": "98",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "07,12",
-          "oddsValue": "246",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "05,15",
-          "oddsValue": "254",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "03,09",
-          "oddsValue": "269",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "05,06",
-          "oddsValue": "274",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "04,06",
-          "oddsValue": "276",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "03,14",
-          "oddsValue": "278",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,15",
-          "oddsValue": "278",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "04,07",
-          "oddsValue": "283",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "03,07",
-          "oddsValue": "298",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "05,09",
-          "oddsValue": "305",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "04,14",
-          "oddsValue": "306",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,09",
-          "oddsValue": "315",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "02,10",
-          "oddsValue": "322",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "07,13",
-          "oddsValue": "327",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "05,10",
-          "oddsValue": "332",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "15,16",
-          "oddsValue": "333",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "09,13",
-          "oddsValue": "334",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "07,11",
-          "oddsValue": "334",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,06",
-          "oddsValue": "340",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "10,13",
-          "oddsValue": "341",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "03,15",
-          "oddsValue": "343",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "03,10",
-          "oddsValue": "346",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,14",
-          "oddsValue": "346",
+          "combString": "01,03",
+          "oddsValue": "99",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
           "combString": "11,15",
-          "oddsValue": "348",
+          "oddsValue": "100",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 73.89,
           "bankerOdds": []
         },
         {
-          "combString": "09,12",
-          "oddsValue": "355",
+          "combString": "11,14",
+          "oddsValue": "114",
           "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,07",
-          "oddsValue": "365",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "12,16",
-          "oddsValue": "366",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "13,16",
-          "oddsValue": "370",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,10",
-          "oddsValue": "382",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "05,07",
-          "oddsValue": "386",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "06,09",
-          "oddsValue": "388",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "04,09",
-          "oddsValue": "389",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 40.62,
           "bankerOdds": []
         },
         {
           "combString": "06,11",
-          "oddsValue": "395",
+          "oddsValue": "119",
+          "hotFavourite": false,
+          "oddsDropValue": 58.39,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,11",
+          "oddsValue": "121",
+          "hotFavourite": false,
+          "oddsDropValue": 37.94,
+          "bankerOdds": []
+        },
+        {
+          "combString": "02,14",
+          "oddsValue": "124",
+          "hotFavourite": false,
+          "oddsDropValue": 19.48,
+          "bankerOdds": []
+        },
+        {
+          "combString": "06,08",
+          "oddsValue": "125",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "14,15",
-          "oddsValue": "398",
+          "combString": "08,14",
+          "oddsValue": "126",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "09,10",
-          "oddsValue": "410",
+          "combString": "02,15",
+          "oddsValue": "127",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 58.08,
           "bankerOdds": []
         },
         {
-          "combString": "06,07",
-          "oddsValue": "417",
+          "combString": "03,06",
+          "oddsValue": "137",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 39.38,
           "bankerOdds": []
         },
         {
-          "combString": "04,10",
-          "oddsValue": "434",
+          "combString": "02,06",
+          "oddsValue": "137",
           "hotFavourite": false,
-          "oddsDropValue": 0,
+          "oddsDropValue": 40.69,
           "bankerOdds": []
         },
         {
-          "combString": "01,15",
-          "oddsValue": "448",
+          "combString": "03,15",
+          "oddsValue": "147",
+          "hotFavourite": false,
+          "oddsDropValue": 56.76,
+          "bankerOdds": []
+        },
+        {
+          "combString": "03,14",
+          "oddsValue": "152",
+          "hotFavourite": false,
+          "oddsDropValue": 16.02,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,04",
+          "oddsValue": "155",
+          "hotFavourite": false,
+          "oddsDropValue": 18.42,
+          "bankerOdds": []
+        },
+        {
+          "combString": "04,14",
+          "oddsValue": "178",
+          "hotFavourite": false,
+          "oddsDropValue": 19.81,
+          "bankerOdds": []
+        },
+        {
+          "combString": "08,15",
+          "oddsValue": "179",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
           "combString": "04,15",
-          "oddsValue": "456",
+          "oddsValue": "181",
+          "hotFavourite": false,
+          "oddsDropValue": 56.17,
+          "bankerOdds": []
+        },
+        {
+          "combString": "04,06",
+          "oddsValue": "181",
+          "hotFavourite": false,
+          "oddsDropValue": 46.13,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,05",
+          "oddsValue": "186",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "07,09",
-          "oddsValue": "465",
+          "combString": "05,15",
+          "oddsValue": "208",
+          "hotFavourite": false,
+          "oddsDropValue": 26.76,
+          "bankerOdds": []
+        },
+        {
+          "combString": "05,06",
+          "oddsValue": "219",
+          "hotFavourite": false,
+          "oddsDropValue": 15.11,
+          "bankerOdds": []
+        },
+        {
+          "combString": "08,09",
+          "oddsValue": "230",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "09,11",
+          "combString": "10,13",
+          "oddsValue": "231",
+          "hotFavourite": false,
+          "oddsDropValue": 30.42,
+          "bankerOdds": []
+        },
+        {
+          "combString": "06,15",
+          "oddsValue": "231",
+          "hotFavourite": false,
+          "oddsDropValue": 64.24,
+          "bankerOdds": []
+        },
+        {
+          "combString": "05,14",
+          "oddsValue": "243",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "07,08",
+          "oddsValue": "248",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,15",
+          "oddsValue": "251",
+          "hotFavourite": false,
+          "oddsDropValue": 49.49,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,06",
+          "oddsValue": "253",
+          "hotFavourite": false,
+          "oddsDropValue": 36.59,
+          "bankerOdds": []
+        },
+        {
+          "combString": "08,10",
+          "oddsValue": "255",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "14,15",
+          "oddsValue": "308",
+          "hotFavourite": false,
+          "oddsDropValue": 23.57,
+          "bankerOdds": []
+        },
+        {
+          "combString": "10,12",
+          "oddsValue": "316",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "08,16",
+          "oddsValue": "325",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "07,13",
+          "oddsValue": "341",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "13,16",
+          "oddsValue": "365",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,14",
+          "oddsValue": "375",
+          "hotFavourite": false,
+          "oddsDropValue": 0.79,
+          "bankerOdds": []
+        },
+        {
+          "combString": "06,14",
+          "oddsValue": "384",
+          "hotFavourite": false,
+          "oddsDropValue": 37.96,
+          "bankerOdds": []
+        },
+        {
+          "combString": "09,13",
+          "oddsValue": "404",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "07,12",
+          "oddsValue": "406",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "09,12",
           "oddsValue": "493",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "07,14",
-          "oddsValue": "499",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "01,16",
+          "combString": "12,16",
           "oddsValue": "532",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "06,15",
-          "oddsValue": "544",
+          "combString": "02,07",
+          "oddsValue": "536",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "03,16",
-          "oddsValue": "549",
+          "combString": "03,10",
+          "oddsValue": "606",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "14,16",
-          "oddsValue": "549",
+          "combString": "01,09",
+          "oddsValue": "614",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "02,16",
-          "oddsValue": "556",
+          "combString": "03,09",
+          "oddsValue": "623",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "06,14",
-          "oddsValue": "567",
+          "combString": "03,07",
+          "oddsValue": "733",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "06,16",
-          "oddsValue": "569",
+          "combString": "05,09",
+          "oddsValue": "758",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "06,10",
-          "oddsValue": "646",
+          "combString": "04,07",
+          "oddsValue": "779",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "02,10",
+          "oddsValue": "798",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "02,09",
+          "oddsValue": "819",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "05,10",
+          "oddsValue": "825",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "07,11",
+          "oddsValue": "835",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
           "combString": "10,11",
-          "oddsValue": "664",
+          "oddsValue": "839",
+          "hotFavourite": false,
+          "oddsDropValue": 3.56,
+          "bankerOdds": []
+        },
+        {
+          "combString": "05,07",
+          "oddsValue": "858",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "05,16",
-          "oddsValue": "668",
+          "combString": "04,10",
+          "oddsValue": "874",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "07,15",
-          "oddsValue": "670",
+          "combString": "01,10",
+          "oddsValue": "880",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "07,10",
-          "oddsValue": "709",
+          "combString": "01,07",
+          "oddsValue": "936",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "10,15",
-          "oddsValue": "727",
+          "combString": "15,16",
+          "oddsValue": "945",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "04,16",
-          "oddsValue": "761",
+          "combString": "04,09",
+          "oddsValue": "975",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "10,16",
-          "oddsValue": "827",
+          "combString": "06,07",
+          "oddsValue": "999",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "07,16",
-          "oddsValue": "848",
+          "combString": "03,16",
+          "oddsValue": "999",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "11,16",
-          "oddsValue": "879",
+          "combString": "02,16",
+          "oddsValue": "999",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
-          "combString": "09,14",
-          "oddsValue": "907",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "09,16",
-          "oddsValue": "958",
-          "hotFavourite": false,
-          "oddsDropValue": 0,
-          "bankerOdds": []
-        },
-        {
-          "combString": "09,15",
-          "oddsValue": "964",
+          "combString": "06,10",
+          "oddsValue": "999",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
         },
         {
           "combString": "10,14",
-          "oddsValue": "998",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "01,16",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "07,14",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "06,09",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "14,16",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "09,11",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "09,10",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "05,16",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "10,15",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "07,15",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "06,16",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "07,09",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "04,16",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "09,14",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "11,16",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "07,10",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "09,15",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "10,16",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "07,16",
+          "oddsValue": "999",
+          "hotFavourite": false,
+          "oddsDropValue": 0,
+          "bankerOdds": []
+        },
+        {
+          "combString": "09,16",
+          "oddsValue": "999",
           "hotFavourite": false,
           "oddsDropValue": 0,
           "bankerOdds": []
